@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T10:46:38.920926+00:00",
-  "count": 17,
-  "visible_count": 13,
+  "updated_at": "2026-12-27T17:33:38.139032+00:00",
+  "count": 18,
+  "visible_count": 14,
   "quality_definition": "Whole houses/villas/palazzi/casali with space/nature and plausible airport access; apartments, land, garages and tiny units are penalized or hidden.",
   "sources": [
     "Idealista",
@@ -17,6 +17,36 @@
     "Molise"
   ],
   "opportunities": [
+    {
+      "id": "455ab6f4e3f2",
+      "title": "Casa indipendente in vendita in Via Roma, 131, Bolognetta - Idealista",
+      "url": "https://www.idealista.it/immobile/32228222/",
+      "source": "Idealista",
+      "region": "Sicilia",
+      "city": null,
+      "price_eur": 72000,
+      "sqm": 200,
+      "rooms": null,
+      "price_per_sqm": 360.0,
+      "property_type": "Maison entière",
+      "airport_access": "probablement <1h30 aéroport",
+      "nearest_airport_hint": "Palermo",
+      "score": 94,
+      "score_parts": {
+        "budget": 18,
+        "volume": 24,
+        "type": 20,
+        "nature": 0,
+        "airport": 12,
+        "risk": 0
+      },
+      "quality_tier": "Top coliving pick",
+      "is_coliving_candidate": true,
+      "reject_reasons": [],
+      "reason": "Maison entière · volume exploitable (200 m²) · probablement <1h30 aéroport · budget compatible (72 000€) · prix/m² intéressant (~360 €/m²)",
+      "snippet": "Casa indipendente in vendita in Via Roma, 131, Bolognetta, € 72.000 € 10% Sicilia, Palermo, Bolognetta ・ proponiamo in vendita Casa indipendente di 200 mq, ...",
+      "scraped_at": "2026-12-27T17:33:36.635270+00:00"
+    },
     {
       "id": "34725d95a1f0",
       "title": "Terratetto unifamiliare via Petrarca 25, Centro, Palazzolo Acreide",
@@ -525,7 +555,7 @@
       "reject_reasons": [],
       "reason": "Maison de village · Sicilia",
       "snippet": "Terratetto unifamiliare corso umberto i 215, Nizza di Sicilia ; Prezzo: € 110.000 ; Prezzo al m²: 1.294 €/m².",
-      "scraped_at": "2026-12-27T10:46:38.168604+00:00"
+      "scraped_at": "2026-12-27T17:33:37.887165+00:00"
     }
   ]
 }
